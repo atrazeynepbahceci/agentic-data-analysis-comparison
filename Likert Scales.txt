@@ -1,0 +1,16 @@
+Understandability
+Score – Description
+1 – Very confusing: The insights are hard to follow, unclear, or full of jargon; requires significant effort to understand.
+2 – Somewhat confusing: Parts of the insights are understandable, but there are notable ambiguities or unclear explanations.
+3 – Neutral / Moderately understandable: The insights are generally understandable, but some sections could be clearer or better explained.
+4 – Understandable: The insights are clear, logical, and mostly easy to follow; minor improvements could enhance clarity.
+5 – Very clear: The insights are highly understandable, well-structured, and easy to interpret with minimal effort.
+
+
+Goal Alignment
+Score – Description
+1 – Not aligned at all: The insights do not relate to the intended goals or objectives; they are irrelevant.
+2 – Slightly aligned: Only a small portion of the insights relates to the goals; most content is off-target.
+3 – Moderately aligned: Some insights align with the goals, but key areas are missing or partially addressed.
+4 – Mostly aligned: The insights largely reflect the goals and objectives, with minor gaps or omissions.
+5 – Fully aligned: The insights are completely consistent with the intended goals and directly support decision-making or objectives.
