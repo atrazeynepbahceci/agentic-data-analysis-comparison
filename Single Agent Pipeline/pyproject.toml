@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent_pipeline"
+version = "0.1.0"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+gemini = ["langchain-google-genai>=4.0"]
+
+[project.scripts]
+agent_pipeline = "agent_pipeline.cli:main"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["agent_pipeline*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-m 'not live'"
+markers = ["live: needs real BigQuery and LLM credentials"]
