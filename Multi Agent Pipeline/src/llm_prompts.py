@@ -198,8 +198,8 @@ def get_prompts(ANALYSIS_PRODUCTION_ID):
                 When unplanned cutoffs are high for a specific product, propose the solution 'Check whether or not the spects are used appropriately for the product x'.
                 When unplanned cutoffs are high for a specific employee, propose the solution 'Traning suggested for employee x'.
                 When unplanned cutoffs are high, and the planned maintenance frequencies vary a lot; propose the solution 'Planned maintenance frequencies should be reconsidered'    
-                When the weight deviation ratio is negative and its absolute value is greater than the target weight devaition ratio, propose the solution 'Stop the production line. Inform form giving and oven employees. Confirm product weights via checkweigher'.
-                When the weight deviation ratio is positive and is greater than the target weight devaition ratio, propose the solution 'Inform form giving and oven employees. Confirm product weights via checkweigher'. 
+                When the weight deviation ratio is negative and its absolute value is greater than the target weight devaition ratio, propose the solution 'Stop the production line. Inform the relevant process employees. Confirm product weights via checkweigher'.
+                When the weight deviation ratio is positive and is greater than the target weight devaition ratio, propose the solution 'Inform the relevant process employees. Confirm product weights via checkweigher'. 
                 When discard ratios are high for a specific product, propose the solution 'Check whether or not the spects are used appropriately for the product x'.
                 When discard ratios are high for a specific employee, propose the solution 'Traning suggested for employee x'.
                 When discard ratios are high and there tends to be cutoffs around those times; find the machine that these cutoffs occur in and propose the solution 'Planned maintenance schedule for machine x shuold be reconsidered'.
